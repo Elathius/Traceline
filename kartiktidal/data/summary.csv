@@ -1,0 +1,4 @@
+OBJECTID *,Start Date,End Date,ILI Vendor,Tool Type,Start Odometer,End Odometer,Shape *
+1,6/19/2007,6/19/2007,Rosen,Axial MFL,0,"57,266.64",Polyline ZM
+2,5/6/2015,5/6/2015,Baker Hughes,MFL-A/XT,0,"57,340.00",Polyline ZM
+3,2/23/2022,2/23/2022,Baker Hughes,C-MFL,0,"57,444.68",Polyline ZM

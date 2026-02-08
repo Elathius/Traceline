@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #161616;
+  --color-card: #1a1a1a;
+  --color-card-border: rgba(255, 255, 255, 0.06);
+  --color-neon-red: #ff3b5c;
+}
+
+* {
+  margin: 0;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+/* SVG internals should never get padding */
+svg, svg * {
+  padding: 0;
+}
+
+/* Reset padding inside the pipe visualization box, but restore it for the toolbar bars */
+[data-pipe-area],
+[data-pipe-area] * {
+  padding: 0;
+}
+[data-pipe-bar],
+[data-pipe-bar] * {
+  padding: 5px;
+}
+[data-pipe-bar] svg,
+[data-pipe-bar] svg * {
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #0f0f0f;
+  color: #e0e0e0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+select option {
+  background: #1a1a1a;
+  color: #e0e0e0;
+}

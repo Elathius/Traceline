@@ -1,0 +1,83 @@
+{
+  "feature_columns": [
+    "source_year",
+    "joint_number",
+    "joint_length_ft",
+    "wall_thickness_in",
+    "dist_to_upstream_weld_ft",
+    "dist_to_downstream_weld_ft",
+    "log_distance_ft",
+    "clock_position_decimal",
+    "elevation_ft",
+    "tool_velocity_ft_s",
+    "mop_psi",
+    "smys_psi",
+    "pdesign_psi",
+    "evaluation_pressure_psi",
+    "pipe_diameter_in",
+    "distance_to_seam_weld_in",
+    "event",
+    "is_internal",
+    "pipe_type",
+    "seam_position",
+    "dimension_classification",
+    "bend_direction"
+  ],
+  "numeric_columns": [
+    "source_year",
+    "joint_number",
+    "joint_length_ft",
+    "wall_thickness_in",
+    "dist_to_upstream_weld_ft",
+    "log_distance_ft",
+    "clock_position_decimal",
+    "elevation_ft",
+    "event",
+    "is_internal"
+  ],
+  "categorical_columns": [
+    "dist_to_downstream_weld_ft",
+    "tool_velocity_ft_s",
+    "mop_psi",
+    "smys_psi",
+    "pdesign_psi",
+    "evaluation_pressure_psi",
+    "pipe_diameter_in",
+    "distance_to_seam_weld_in",
+    "pipe_type",
+    "seam_position",
+    "dimension_classification",
+    "bend_direction"
+  ],
+  "numeric_medians": {
+    "source_year": 2022.0,
+    "joint_number": 11540.0,
+    "joint_length_ft": 40.161,
+    "wall_thickness_in": 0.344,
+    "dist_to_upstream_weld_ft": 0.587,
+    "log_distance_ft": 41510.65,
+    "clock_position_decimal": 6.0,
+    "elevation_ft": 139.38,
+    "event": null,
+    "is_internal": null
+  },
+  "categorical_modes": {
+    "dist_to_downstream_weld_ft": 0.87,
+    "tool_velocity_ft_s": 0.7,
+    "mop_psi": 1160.0,
+    "smys_psi": 65000.0,
+    "pdesign_psi": 1341.6,
+    "evaluation_pressure_psi": 1025,
+    "pipe_diameter_in": 24,
+    "distance_to_seam_weld_in": 1.047,
+    "pipe_type": "E.R. WELD",
+    "seam_position": "08:36",
+    "dimension_classification": "GENE",
+    "bend_direction": "STRAIGHT"
+  },
+  "metrics": {
+    "mae": 6.075940549007624,
+    "rmse": 8.484830033059454,
+    "r2": 0.09126547885037783
+  }
+}
